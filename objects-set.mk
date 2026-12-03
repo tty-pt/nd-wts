@@ -1,1 +1,1 @@
-CFLAGS-libnd-wts-o := -fPIC
+CFLAGS-libnd-wts-o += ${CFLAGS-LIB}
